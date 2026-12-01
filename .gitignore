@@ -1,0 +1,10 @@
+# Ambientes virtuais e artefatos de execução (não versionar)
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+mutants/
