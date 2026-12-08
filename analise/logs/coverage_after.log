@@ -1,0 +1,575 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0
+rootdir: /home/gabrieldev/raio-x-querido-diario/querido-diario/querido_diario_raspadores
+configfile: pyproject.toml
+plugins: cov-7.1.0
+collected 132 items
+
+tests/test_adiarios_v1.py ..                                             [  1%]
+tests/test_adiarios_v2.py ..                                             [  3%]
+tests/test_aratext.py ..                                                 [  4%]
+tests/test_blocking.py ............                                      [ 13%]
+tests/test_dates.py ..................................                   [ 39%]
+tests/test_diof.py .....                                                 [ 43%]
+tests/test_dosp.py ..                                                    [ 44%]
+tests/test_extraction.py ........................................        [ 75%]
+tests/test_middlewares.py ...                                            [ 77%]
+tests/test_pipelines.py .......x....                                     [ 86%]
+tests/test_rj_itaguai.py ..                                              [ 87%]
+tests/test_scheduler.py .........                                        [ 94%]
+tests/test_scrapy_cloud_compatibility.py .                               [ 95%]
+tests/test_settings_and_models.py ...                                    [ 97%]
+tests/test_sigpub.py .                                                   [ 98%]
+tests/test_spider_compatibility.py .                                     [ 99%]
+tests/test_syntax_warnings.py ./home/gabrieldev/.cache/uv/archive-v0/owHYqGwjod-SxIbP/lib/python3.13/site-packages/coverage/collector.py:463: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7c6c1a78c8b0>
+  tuples.append((l1, l2))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+                                          [100%]
+
+=============================== warnings summary ===============================
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_detects_challenge_in_gzip_encoded_response
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_gzip_encoded_real_content_passes_through
+  /home/gabrieldev/raio-x-querido-diario/querido-diario/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:44: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_request() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+    self._check_mw_method_spider_arg(mw.process_request)
+
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_detects_challenge_in_gzip_encoded_response
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_gzip_encoded_real_content_passes_through
+  /home/gabrieldev/raio-x-querido-diario/querido-diario/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:47: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_response() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+    self._check_mw_method_spider_arg(mw.process_response)
+
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_detects_challenge_in_gzip_encoded_response
+tests/test_blocking.py::TestMiddlewareOrderInProjectSettings::test_gzip_encoded_real_content_passes_through
+  /home/gabrieldev/raio-x-querido-diario/querido-diario/querido_diario_raspadores/.venv/lib/python3.13/site-packages/scrapy/core/downloader/middleware.py:50: ScrapyDeprecationWarning: GazetteDownloaderMiddleware.process_exception() requires a spider argument, this is deprecated and the argument will not be passed in future Scrapy versions. If you need to access the spider instance you can save the crawler instance passed to from_crawler() and use its spider attribute.
+    self._check_mw_method_spider_arg(mw.process_exception)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Name                                                     Stmts   Miss Branch BrPart  Cover   Missing
+----------------------------------------------------------------------------------------------------
+gazette/__init__.py                                          2      0      0      0   100%
+gazette/commands/__init__.py                                 0      0      0      0   100%
+gazette/commands/qd-list-enabled.py                         27     27      6      0     0%   1-55
+gazette/commands/qd-sync-spiders.py                         22     22      4      0     0%   20-55
+gazette/database/__init__.py                                 0      0      0      0   100%
+gazette/database/models.py                                  83     24      8      1    68%   35, 50-61, 65-93, 97-101
+gazette/extensions.py                                       25     25      2      0     0%   1-44
+gazette/items.py                                            16      0      0      0   100%
+gazette/middlewares.py                                      47     14      6      0    66%   22, 25, 35-37, 43, 49-50, 57, 64-65, 68, 125, 128
+gazette/monitors.py                                         50     50     12      0     0%   1-108
+gazette/pipelines.py                                       167     57     36      4    61%   30->33, 92-122, 141-143, 222, 230-248, 252-265, 271-279, 306-312, 320-330, 336-346
+gazette/schema.py                                            3      0      0      0   100%
+gazette/settings.py                                         36      0      0      0   100%
+gazette/spiders/__init__.py                                  0      0      0      0   100%
+gazette/spiders/al/__init__.py                               0      0      0      0   100%
+gazette/spiders/al/al_associacao_municipios.py               8      0      0      0   100%
+gazette/spiders/al/al_igaci.py                               8      0      0      0   100%
+gazette/spiders/al/al_maceio.py                              7      0      0      0   100%
+gazette/spiders/al/al_maragogi.py                           40     22      8      0    38%   20, 27-52, 60, 69-74
+gazette/spiders/am/__init__.py                               0      0      0      0   100%
+gazette/spiders/am/am_manaus.py                             36     22      8      0    32%   21-50, 53-65
+gazette/spiders/ap/__init__.py                               0      0      0      0   100%
+gazette/spiders/ap/ap_macapa.py                             42     28     10      0    27%   17-27, 36-47, 50-59, 62-73
+gazette/spiders/ap/ap_santana.py                            21     10      6      0    41%   19-32
+gazette/spiders/ap/ap_tartarugalzinho.py                     8      0      0      0   100%
+gazette/spiders/ba/__init__.py                               0      0      0      0   100%
+gazette/spiders/ba/ba_abare.py                               8      0      0      0   100%
+gazette/spiders/ba/ba_acajutiba.py                           7      0      0      0   100%
+gazette/spiders/ba/ba_adustina.py                            8      0      0      0   100%
+gazette/spiders/ba/ba_alagoinhas.py                          7      0      0      0   100%
+gazette/spiders/ba/ba_alcobaca.py                            7      0      0      0   100%
+gazette/spiders/ba/ba_almadina.py                            8      0      0      0   100%
+gazette/spiders/ba/ba_anage.py                               8      0      0      0   100%
+gazette/spiders/ba/ba_andorinha.py                           8      0      0      0   100%
+gazette/spiders/ba/ba_angical.py                             7      0      0      0   100%
+gazette/spiders/ba/ba_antas.py                               8      0      0      0   100%
+gazette/spiders/ba/ba_apuarema.py                            8      0      0      0   100%
+gazette/spiders/ba/ba_aracas.py                              8      0      0      0   100%
+gazette/spiders/ba/ba_aramari.py                             8      0      0      0   100%
+gazette/spiders/ba/ba_arataca.py                             8      0      0      0   100%
+gazette/spiders/ba/ba_banzae.py                              7      0      0      0   100%
+gazette/spiders/ba/ba_barreiras.py                          43     26     14      0    30%   22-28, 31-53, 62-64
+gazette/spiders/ba/ba_barrocas_2017.py                       7      0      0      0   100%
+gazette/spiders/ba/ba_brotas_de_macaubas.py                  7      0      0      0   100%
+gazette/spiders/ba/ba_cachoeira_2017.py                      7      0      0      0   100%
+gazette/spiders/ba/ba_cacule_2014.py                         7      0      0      0   100%
+gazette/spiders/ba/ba_caetite.py                             7      0      0      0   100%
+gazette/spiders/ba/ba_camamu_2017.py                         7      0      0      0   100%
+gazette/spiders/ba/ba_campo_alegre_de_lourdes.py             7      0      0      0   100%
+gazette/spiders/ba/ba_campo_formoso.py                       7      0      0      0   100%
+gazette/spiders/ba/ba_canudos.py                             7      0      0      0   100%
+gazette/spiders/ba/ba_catolandia_2015.py                     7      0      0      0   100%
+gazette/spiders/ba/ba_catu_2014.py                           7      0      0      0   100%
+gazette/spiders/ba/ba_cicero_dantas.py                       7      0      0      0   100%
+gazette/spiders/ba/ba_cipo.py                                7      0      0      0   100%
+gazette/spiders/ba/ba_correntina_2007.py                     9      0      0      0   100%
+gazette/spiders/ba/ba_correntina_2025.py                     7      0      0      0   100%
+gazette/spiders/ba/ba_cotegipe.py                            7      0      0      0   100%
+gazette/spiders/ba/ba_cristopolis.py                         7      0      0      0   100%
+gazette/spiders/ba/ba_cruz_das_almas.py                      7      0      0      0   100%
+gazette/spiders/ba/ba_esplanada.py                           7      0      0      0   100%
+gazette/spiders/ba/ba_feira_de_santana.py                   54     34     12      0    30%   21-65, 68-74, 78, 82-83
+gazette/spiders/ba/ba_formosa_do_rio_preto.py                7      0      0      0   100%
+gazette/spiders/ba/ba_inhambupe.py                           7      0      0      0   100%
+gazette/spiders/ba/ba_ipiau.py                               7      0      0      0   100%
+gazette/spiders/ba/ba_irara.py                               7      0      0      0   100%
+gazette/spiders/ba/ba_itaberaba.py                           7      0      0      0   100%
+gazette/spiders/ba/ba_itamaraju.py                           7      0      0      0   100%
+gazette/spiders/ba/ba_itapetinga.py                          7      0      0      0   100%
+gazette/spiders/ba/ba_itapicuru.py                           7      0      0      0   100%
+gazette/spiders/ba/ba_itatim.py                              8      0      0      0   100%
+gazette/spiders/ba/ba_ituacu.py                              7      0      0      0   100%
+gazette/spiders/ba/ba_jaborandi.py                           8      0      0      0   100%
+gazette/spiders/ba/ba_jaguaquara.py                          7      0      0      0   100%
+gazette/spiders/ba/ba_jeremoabo.py                           8      0      0      0   100%
+gazette/spiders/ba/ba_juazeiro.py                            7      0      0      0   100%
+gazette/spiders/ba/ba_laje.py                                7      0      0      0   100%
+gazette/spiders/ba/ba_lajedao.py                             7      0      0      0   100%
+gazette/spiders/ba/ba_lauro_de_freitas.py                    8      0      0      0   100%
+gazette/spiders/ba/ba_luis_eduardo_magalhaes.py              8      0      0      0   100%
+gazette/spiders/ba/ba_macajuba.py                            7      0      0      0   100%
+gazette/spiders/ba/ba_maragogipe.py                          8      0      0      0   100%
+gazette/spiders/ba/ba_mascote.py                             7      0      0      0   100%
+gazette/spiders/ba/ba_monte_santo.py                         7      0      0      0   100%
+gazette/spiders/ba/ba_morro_do_chapeu.py                     7      0      0      0   100%
+gazette/spiders/ba/ba_mucuri.py                              7      0      0      0   100%
+gazette/spiders/ba/ba_prado.py                               7      0      0      0   100%
+gazette/spiders/ba/ba_riachao_das_neves.py                   8      0      0      0   100%
+gazette/spiders/ba/ba_salvador.py                           32     18      6      0    37%   19-34, 37-48, 51-56
+gazette/spiders/ba/ba_santa_cruz_cabralia.py                 7      0      0      0   100%
+gazette/spiders/ba/ba_santa_luzia_2021.py                    8      0      0      0   100%
+gazette/spiders/ba/ba_santa_luzia_2024.py                    8      0      0      0   100%
+gazette/spiders/ba/ba_santa_rita_de_cassia.py                7      0      0      0   100%
+gazette/spiders/ba/ba_santo_estevao.py                       7      0      0      0   100%
+gazette/spiders/ba/ba_satiro_dias.py                         7      0      0      0   100%
+gazette/spiders/ba/ba_senhor_do_bonfim.py                    7      0      0      0   100%
+gazette/spiders/ba/ba_sento_se.py                            7      0      0      0   100%
+gazette/spiders/ba/ba_tapiramuta.py                          7      0      0      0   100%
+gazette/spiders/ba/ba_teolandia.py                           7      0      0      0   100%
+gazette/spiders/ba/ba_tucano.py                              7      0      0      0   100%
+gazette/spiders/base/__init__.py                            27      9     10      3    68%   21, 24, 27, 32-36, 41-45
+gazette/spiders/base/adiarios_v1.py                         47     29     10      1    33%   19, 24-27, 33-40, 43-71, 89-101
+gazette/spiders/base/adiarios_v2.py                         43     24      8      1    39%   19, 24-27, 33-40, 44-63, 79-84, 90-102
+gazette/spiders/base/administracaopublica.py                29     17     12      0    29%   21-24, 27-30, 35-52
+gazette/spiders/base/adminlte.py                            37     26      6      0    26%   17-20, 23-35, 44-57, 62-79
+gazette/spiders/base/aplus.py                               31     19      6      0    32%   14-19, 22-24, 30-42, 51-57
+gazette/spiders/base/aratext.py                             36     15     10      3    57%   15, 18, 27-48, 67-70
+gazette/spiders/base/atende_v2.py                           40     27     14      0    24%   22-25, 28-30, 38-68, 76-91, 94-95
+gazette/spiders/base/barcodigital.py                        28     14     12      0    35%   19-22, 25-27, 30-41
+gazette/spiders/base/diariooficialbr.py                     27     17      6      0    30%   13-16, 19-20, 23-49
+gazette/spiders/base/dioenet.py                             37     24     10      0    28%   20-26, 29-37, 45-72, 80-83
+gazette/spiders/base/diof.py                                58     14     20      3    68%   37, 39, 53, 72-77, 141-144, 147-154
+gazette/spiders/base/dionet.py                              29     18      8      0    30%   23-28, 31-35, 38-50
+gazette/spiders/base/doem.py                                32     17      8      0    38%   22-25, 28-31, 39-47, 59-62, 68-69, 75
+gazette/spiders/base/dosp.py                                27      3      6      2    85%   18, 23-24, 42->37
+gazette/spiders/base/imprensa_oficial.py                    35     22     12      0    28%   15-24, 27-30, 35-47, 50-60
+gazette/spiders/base/instar.py                              41     27      8      0    29%   16-21, 24-30, 36-46, 56-80, 83-86
+gazette/spiders/base/modernizacao.py                        34     20     10      0    32%   23-29, 35-60
+gazette/spiders/base/municipioonline.py                     32     19      8      0    32%   20-26, 29-30, 43-50, 53-67
+gazette/spiders/base/portalgov.py                           31     20     10      0    27%   14-21, 24, 33-50
+gazette/spiders/base/ptio.py                                29     19     10      0    26%   13-16, 19, 22-53
+gazette/spiders/base/siganet.py                             21     11      6      0    37%   13-18, 21, 24-33
+gazette/spiders/base/sigpub.py                              33     17     10      1    40%   31, 41-55, 64-75, 85-91
+gazette/spiders/ce/__init__.py                               0      0      0      0   100%
+gazette/spiders/ce/ce_aurora.py                              8      0      0      0   100%
+gazette/spiders/ce/ce_caninde.py                             8      0      0      0   100%
+gazette/spiders/ce/ce_caririacu.py                           8      0      0      0   100%
+gazette/spiders/ce/ce_caucaia.py                             8      0      0      0   100%
+gazette/spiders/ce/ce_cedro.py                               8      0      0      0   100%
+gazette/spiders/ce/ce_crateus.py                             8      0      0      0   100%
+gazette/spiders/ce/ce_general_sampaio.py                     8      0      0      0   100%
+gazette/spiders/ce/ce_hidrolandia.py                         8      0      0      0   100%
+gazette/spiders/ce/ce_horizonte.py                           7      0      0      0   100%
+gazette/spiders/ce/ce_itaitinga.py                           8      0      0      0   100%
+gazette/spiders/ce/ce_jaguaribe.py                           8      0      0      0   100%
+gazette/spiders/ce/ce_juazeiro_do_norte.py                   8      0      0      0   100%
+gazette/spiders/ce/ce_sobral.py                             49     35     20      0    20%   19-28, 35-51, 62-91
+gazette/spiders/df/__init__.py                               0      0      0      0   100%
+gazette/spiders/df/df_brasilia.py                           35     18     10      0    38%   41-43, 50-57, 65-76
+gazette/spiders/es/__init__.py                               0      0      0      0   100%
+gazette/spiders/es/es_serra.py                               8      0      0      0   100%
+gazette/spiders/es/es_vila_velha.py                         45     30     12      0    26%   19-22, 25-60, 65-67, 70-79
+gazette/spiders/es/es_vitoria.py                            39     20     14      0    36%   27, 33-40, 50-59, 67-91
+gazette/spiders/go/__init__.py                               0      0      0      0   100%
+gazette/spiders/go/go_aparecida_de_goiania.py               17      7      4      0    48%   15-25
+gazette/spiders/go/go_goiania.py                            32     18      8      0    35%   19-22, 27-50
+gazette/spiders/ma/__init__.py                               0      0      0      0   100%
+gazette/spiders/ma/ma_afonso_cunha.py                        8      0      0      0   100%
+gazette/spiders/ma/ma_aldeias_altas.py                      20      8      4      0    50%   17-18, 23-31
+gazette/spiders/ma/ma_anajatuba.py                           8      0      0      0   100%
+gazette/spiders/ma/ma_axixa.py                               8      0      0      0   100%
+gazette/spiders/ma/ma_bacabal.py                             7      0      0      0   100%
+gazette/spiders/ma/ma_bacuri.py                              7      0      0      0   100%
+gazette/spiders/ma/ma_boa_vista_do_gurupi.py                 8      0      0      0   100%
+gazette/spiders/ma/ma_bom_jardim.py                          8      0      0      0   100%
+gazette/spiders/ma/ma_bom_lugar.py                           8      0      0      0   100%
+gazette/spiders/ma/ma_buriticupu.py                          8      0      0      0   100%
+gazette/spiders/ma/ma_caxias_2017.py                        36     19      8      0    39%   33-36, 46-70, 79-80
+gazette/spiders/ma/ma_caxias_2021.py                         7      0      0      0   100%
+gazette/spiders/ma/ma_centro_do_guilherme.py                 8      0      0      0   100%
+gazette/spiders/ma/ma_codo.py                                7      0      0      0   100%
+gazette/spiders/ma/ma_coroata.py                             8      0      0      0   100%
+gazette/spiders/ma/ma_duque_bacelar.py                       7      0      0      0   100%
+gazette/spiders/ma/ma_itapecuru_mirim.py                     8      0      0      0   100%
+gazette/spiders/ma/ma_maracacume.py                          8      0      0      0   100%
+gazette/spiders/ma/ma_maranhaozinho.py                       8      0      0      0   100%
+gazette/spiders/ma/ma_nina_rodrigues.py                      8      0      0      0   100%
+gazette/spiders/ma/ma_nova_iorque.py                         7      0      0      0   100%
+gazette/spiders/ma/ma_peritoro.py                            7      0      0      0   100%
+gazette/spiders/ma/ma_santo_antonio_dos_lopes.py             7      0      0      0   100%
+gazette/spiders/ma/ma_sao_jose_dos_basilios.py              27     13      8      0    40%   20, 26-60
+gazette/spiders/ma/ma_sao_luis.py                           32     18      6      0    37%   20-52
+gazette/spiders/ma/ma_sao_vicente_ferrer.py                  8      0      0      0   100%
+gazette/spiders/ma/ma_turilandia.py                          7      0      0      0   100%
+gazette/spiders/ma/ma_viana.py                               8      0      0      0   100%
+gazette/spiders/ma/ma_ze_doca.py                             8      0      0      0   100%
+gazette/spiders/mg/__init__.py                               0      0      0      0   100%
+gazette/spiders/mg/mg_belo_horizonte.py                     29     14      6      0    43%   22-26, 32-48
+gazette/spiders/mg/mg_betim.py                               7      0      0      0   100%
+gazette/spiders/mg/mg_campo_belo.py                          7      0      0      0   100%
+gazette/spiders/mg/mg_candeias.py                            7      0      0      0   100%
+gazette/spiders/mg/mg_carmo_da_cachoeira.py                  7      0      0      0   100%
+gazette/spiders/mg/mg_carmo_do_rio_claro.py                  7      0      0      0   100%
+gazette/spiders/mg/mg_contagem.py                            7      0      0      0   100%
+gazette/spiders/mg/mg_crucilandia.py                         7      0      0      0   100%
+gazette/spiders/mg/mg_itajuba.py                             7      0      0      0   100%
+gazette/spiders/mg/mg_itauna.py                              7      0      0      0   100%
+gazette/spiders/mg/mg_januaria.py                            7      0      0      0   100%
+gazette/spiders/mg/mg_juatuba.py                             7      0      0      0   100%
+gazette/spiders/mg/mg_nova_serrana.py                        7      0      0      0   100%
+gazette/spiders/mg/mg_onca_de_pitangui.py                    7      0      0      0   100%
+gazette/spiders/mg/mg_piranguinho.py                         7      0      0      0   100%
+gazette/spiders/mg/mg_salinas.py                             7      0      0      0   100%
+gazette/spiders/mg/mg_taiobeiras.py                          7      0      0      0   100%
+gazette/spiders/mg/mg_uberaba_2003.py                       29     17      8      0    32%   18-19, 34-55
+gazette/spiders/mg/mg_uberaba_2021.py                        7      0      0      0   100%
+gazette/spiders/mg/mg_uberlandia.py                         39     20     10      0    39%   26-27, 36-40, 43-72, 75-77
+gazette/spiders/mg/mg_varzea_da_palma.py                     7      0      0      0   100%
+gazette/spiders/ms/__init__.py                               0      0      0      0   100%
+gazette/spiders/ms/ms_bela_vista.py                          7      0      0      0   100%
+gazette/spiders/ms/ms_campo_grande.py                       40     27      8      0    27%   18-23, 26-58
+gazette/spiders/ms/ms_corumba.py                             7      0      0      0   100%
+gazette/spiders/ms/ms_costa_rica.py                          7      0      0      0   100%
+gazette/spiders/ms/ms_deodapolis.py                          7      0      0      0   100%
+gazette/spiders/ms/ms_gloria_de_dourados.py                  7      0      0      0   100%
+gazette/spiders/ms/ms_inocencia.py                           7      0      0      0   100%
+gazette/spiders/ms/ms_maracaju.py                            7      0      0      0   100%
+gazette/spiders/ms/ms_paranhos.py                            7      0      0      0   100%
+gazette/spiders/ms/ms_rio_brilhante.py                       7      0      0      0   100%
+gazette/spiders/mt/__init__.py                               0      0      0      0   100%
+gazette/spiders/mt/mt_cotriguacu.py                          7      0      0      0   100%
+gazette/spiders/mt/mt_cuiaba.py                             21      6      4      0    60%   24-26, 34-36
+gazette/spiders/mt/mt_rondonopolis.py                       21      7      4      0    56%   22-24, 30-34
+gazette/spiders/pa/__init__.py                               0      0      0      0   100%
+gazette/spiders/pa/pa_belem.py                              30     15      2      0    47%   20-31, 34-36, 39-48
+gazette/spiders/pa/pa_garrafao_do_norte.py                   8      0      0      0   100%
+gazette/spiders/pa/pa_santana_do_araguaia.py                 8      0      0      0   100%
+gazette/spiders/pb/__init__.py                               0      0      0      0   100%
+gazette/spiders/pb/pb_jacarau.py                             8      0      0      0   100%
+gazette/spiders/pb/pb_jerico.py                              8      0      0      0   100%
+gazette/spiders/pb/pb_joao_pessoa.py                        28     16     10      0    32%   19-46
+gazette/spiders/pb/pb_marizopolis.py                         8      0      0      0   100%
+gazette/spiders/pb/pb_piloezinhos.py                         8      0      0      0   100%
+gazette/spiders/pb/pb_riachao.py                             8      0      0      0   100%
+gazette/spiders/pb/pb_sao_jose_dos_ramos.py                  8      0      0      0   100%
+gazette/spiders/pb/pb_serraria.py                            8      0      0      0   100%
+gazette/spiders/pb/pb_sertaozinho.py                         8      0      0      0   100%
+gazette/spiders/pb/pb_tacima.py                              8      0      0      0   100%
+gazette/spiders/pe/__init__.py                               0      0      0      0   100%
+gazette/spiders/pe/pe_cabrobo.py                             7      0      0      0   100%
+gazette/spiders/pe/pe_jaboatao_dos_guararapes.py            27     14      8      0    37%   18-35, 38-41
+gazette/spiders/pe/pe_moreilandia.py                         8      0      0      0   100%
+gazette/spiders/pe/pe_petrolina.py                           7      0      0      0   100%
+gazette/spiders/pe/pe_recife_2015.py                        28     10      4      0    56%   47-50, 60-71, 85, 95
+gazette/spiders/pe/pe_recife_2020.py                        39     20      6      0    42%   40-56, 64-71, 80-90, 99, 103, 115
+gazette/spiders/pi/__init__.py                               0      0      0      0   100%
+gazette/spiders/pi/pi_teresina.py                           24     12      4      0    43%   18-22, 27-42
+gazette/spiders/pr/__init__.py                               0      0      0      0   100%
+gazette/spiders/pr/pr_antonio_olinto.py                      7      0      0      0   100%
+gazette/spiders/pr/pr_apucarana.py                           7      0      0      0   100%
+gazette/spiders/pr/pr_arapongas.py                           7      0      0      0   100%
+gazette/spiders/pr/pr_cafelandia.py                          7      0      0      0   100%
+gazette/spiders/pr/pr_cafezal_do_sul.py                      7      0      0      0   100%
+gazette/spiders/pr/pr_campo_largo.py                         7      0      0      0   100%
+gazette/spiders/pr/pr_campo_mourao.py                        7      0      0      0   100%
+gazette/spiders/pr/pr_carambei.py                            7      0      0      0   100%
+gazette/spiders/pr/pr_castro.py                              7      0      0      0   100%
+gazette/spiders/pr/pr_corbelia.py                            7      0      0      0   100%
+gazette/spiders/pr/pr_curitiba.py                           60     45     22      0    18%   29-40, 48-65, 72-111, 122-125, 128
+gazette/spiders/pr/pr_guaraniacu.py                          7      0      0      0   100%
+gazette/spiders/pr/pr_ipiranga.py                            7      0      0      0   100%
+gazette/spiders/pr/pr_jaboti.py                              7      0      0      0   100%
+gazette/spiders/pr/pr_juranda.py                             7      0      0      0   100%
+gazette/spiders/pr/pr_londrina.py                           44     30     12      0    25%   18-29, 40-56, 59-90
+gazette/spiders/pr/pr_mambore.py                             7      0      0      0   100%
+gazette/spiders/pr/pr_marilandia_do_sul.py                   8      0      0      0   100%
+gazette/spiders/pr/pr_maringa.py                            24     11      6      0    43%   18, 24-25, 34-41
+gazette/spiders/pr/pr_ouro_verde_do_oeste.py                 7      0      0      0   100%
+gazette/spiders/pr/pr_pinhais.py                             7      0      0      0   100%
+gazette/spiders/pr/pr_primeiro_de_maio.py                    7      0      0      0   100%
+gazette/spiders/pr/pr_reboucas.py                            7      0      0      0   100%
+gazette/spiders/pr/pr_santo_antonio_do_paraiso.py            7      0      0      0   100%
+gazette/spiders/pr/pr_sao_joao_do_triunfo.py                 7      0      0      0   100%
+gazette/spiders/pr/pr_sao_mateus_do_sul.py                   7      0      0      0   100%
+gazette/spiders/pr/pr_tamboara.py                            7      0      0      0   100%
+gazette/spiders/rj/__init__.py                               0      0      0      0   100%
+gazette/spiders/rj/rj_angra_dos_reis.py                     28     16      8      0    33%   18-44
+gazette/spiders/rj/rj_areal.py                               7      0      0      0   100%
+gazette/spiders/rj/rj_armacao_dos_buzios.py                  8      0      0      0   100%
+gazette/spiders/rj/rj_arraial_do_cabo.py                    21     10      6      0    41%   17-34
+gazette/spiders/rj/rj_barra_mansa.py                        31     16     10      0    37%   20-24, 27-48
+gazette/spiders/rj/rj_belford_roxo.py                        8      0      0      0   100%
+gazette/spiders/rj/rj_cabo_frio.py                           8      0      0      0   100%
+gazette/spiders/rj/rj_campos_dos_goytacazes.py              35     22     12      0    28%   20-66
+gazette/spiders/rj/rj_casimiro_de_abreu.py                   8      0      0      0   100%
+gazette/spiders/rj/rj_comendador_levy_gasparian.py           7      0      0      0   100%
+gazette/spiders/rj/rj_cordeiro.py                            8      0      0      0   100%
+gazette/spiders/rj/rj_duque_de_caxias.py                    32     18     10      0    33%   19-26, 29-51
+gazette/spiders/rj/rj_iguaba_grande.py                       8      0      0      0   100%
+gazette/spiders/rj/rj_itaguai.py                            22      0      6      0   100%
+gazette/spiders/rj/rj_macae.py                              25     11      2      0    52%   18, 28-46, 54
+gazette/spiders/rj/rj_marica.py                             34     18     12      0    35%   20-22, 35-54, 61-63
+gazette/spiders/rj/rj_mesquita.py                           10      0      0      0   100%
+gazette/spiders/rj/rj_miguel_pereira.py                      8      0      0      0   100%
+gazette/spiders/rj/rj_niteroi.py                            20      6      2      0    64%   33-38, 44
+gazette/spiders/rj/rj_nova_friburgo.py                       8      0      0      0   100%
+gazette/spiders/rj/rj_nova_iguacu.py                        25     12      8      0    39%   18-19, 25-38
+gazette/spiders/rj/rj_quatis.py                              8      0      0      0   100%
+gazette/spiders/rj/rj_queimados.py                           8      0      0      0   100%
+gazette/spiders/rj/rj_quissama.py                            8      0      0      0   100%
+gazette/spiders/rj/rj_rio_de_janeiro.py                      7      0      0      0   100%
+gazette/spiders/rj/rj_sao_joao_da_barra.py                   8      0      0      0   100%
+gazette/spiders/rj/rj_sao_joao_de_meriti.py                  8      0      0      0   100%
+gazette/spiders/rj/rj_sao_jose_do_vale_do_rio_preto.py       7      0      0      0   100%
+gazette/spiders/rj/rj_sao_pedro_da_aldeia.py                 9      0      0      0   100%
+gazette/spiders/rj/rj_sapucaia.py                            7      0      0      0   100%
+gazette/spiders/rj/rj_saquarema.py                          23     12      6      0    38%   16-29
+gazette/spiders/rj/rj_sumidouro.py                           8      0      0      0   100%
+gazette/spiders/rj/rj_varre_sai.py                           8      0      0      0   100%
+gazette/spiders/rn/__init__.py                               0      0      0      0   100%
+gazette/spiders/rn/rn_mossoro_2008.py                       34     20     10      0    32%   19-26, 31-49, 52-56
+gazette/spiders/rn/rn_mossoro_2023.py                       31     18     10      0    32%   17-37, 40-42, 45-52
+gazette/spiders/rn/rn_natal.py                              22      9      4      0    50%   19-22, 25-34
+gazette/spiders/rn/rn_pau_dos_ferros_2017.py                30     17      6      0    36%   19-47
+gazette/spiders/rn/rn_pau_dos_ferros_2022.py                 8      0      0      0   100%
+gazette/spiders/rn/rn_santa_cruz.py                          8      0      0      0   100%
+gazette/spiders/rn/rn_sao_francisco_do_oeste.py              8      0      0      0   100%
+gazette/spiders/rn/rn_taboleiro_grande.py                    8      0      0      0   100%
+gazette/spiders/ro/__init__.py                               0      0      0      0   100%
+gazette/spiders/ro/ro_jaru.py                                8      0      0      0   100%
+gazette/spiders/rr/__init__.py                               0      0      0      0   100%
+gazette/spiders/rr/rr_boa_vista.py                          23     10      4      0    48%   19-36
+gazette/spiders/rs/__init__.py                               0      0      0      0   100%
+gazette/spiders/rs/rs_bento_goncalves.py                     7      0      0      0   100%
+gazette/spiders/rs/rs_cachoeira_do_sul.py                    7      0      0      0   100%
+gazette/spiders/rs/rs_camaqua.py                             7      0      0      0   100%
+gazette/spiders/rs/rs_candelaria.py                          7      0      0      0   100%
+gazette/spiders/rs/rs_caxias_do_sul.py                      26     14      4      0    40%   18-29, 32-55
+gazette/spiders/rs/rs_cerrito.py                             7      0      0      0   100%
+gazette/spiders/rs/rs_dois_irmaos.py                         7      0      0      0   100%
+gazette/spiders/rs/rs_estrela.py                             7      0      0      0   100%
+gazette/spiders/rs/rs_gravatai.py                            7      0      0      0   100%
+gazette/spiders/rs/rs_horizontina.py                         7      0      0      0   100%
+gazette/spiders/rs/rs_marau.py                               7      0      0      0   100%
+gazette/spiders/rs/rs_panambi.py                             7      0      0      0   100%
+gazette/spiders/rs/rs_porto_alegre.py                       52     35     18      0    24%   19-23, 26-41, 49-56, 59-63, 66-72
+gazette/spiders/rs/rs_quatro_irmaos.py                       7      0      0      0   100%
+gazette/spiders/rs/rs_santa_clara_do_sul.py                  7      0      0      0   100%
+gazette/spiders/rs/rs_santa_rosa.py                          7      0      0      0   100%
+gazette/spiders/rs/rs_sao_francisco_de_paula.py              7      0      0      0   100%
+gazette/spiders/rs/rs_sao_joao_do_polesine.py                7      0      0      0   100%
+gazette/spiders/rs/rs_sobradinho.py                          7      0      0      0   100%
+gazette/spiders/rs/rs_tres_arroios.py                        7      0      0      0   100%
+gazette/spiders/rs/rs_vera_cruz.py                           7      0      0      0   100%
+gazette/spiders/sc/__init__.py                               0      0      0      0   100%
+gazette/spiders/sc/sc_florianopolis_2009.py                 44     24     10      0    37%   19-27, 33-42, 54-58, 62-68, 72-73
+gazette/spiders/sc/sc_florianopolis_2024.py                 25     13      6      0    39%   16-21, 30, 33-49
+gazette/spiders/sc/sc_joinville.py                          39     18      8      0    45%   26-45, 48-50, 53-54, 57-58
+gazette/spiders/se/__init__.py                               0      0      0      0   100%
+gazette/spiders/se/se_aquidaba.py                            8      0      0      0   100%
+gazette/spiders/se/se_aracaju.py                            70     49     18      0    24%   22, 30, 33-34, 43-52, 55-78, 93-101, 110-147
+gazette/spiders/se/se_areia_branca.py                        8      0      0      0   100%
+gazette/spiders/se/se_barra_dos_coqueiros.py                 8      0      0      0   100%
+gazette/spiders/se/se_campo_do_brito.py                      8      0      0      0   100%
+gazette/spiders/se/se_canhoba.py                             8      0      0      0   100%
+gazette/spiders/se/se_caninde_de_sao_francisco.py            8      0      0      0   100%
+gazette/spiders/se/se_capela.py                              8      0      0      0   100%
+gazette/spiders/se/se_divina_pastora.py                      8      0      0      0   100%
+gazette/spiders/se/se_estancia.py                            8      0      0      0   100%
+gazette/spiders/se/se_frei_paulo.py                          8      0      0      0   100%
+gazette/spiders/se/se_ilha_das_flores.py                     8      0      0      0   100%
+gazette/spiders/se/se_itabaiana.py                           8      0      0      0   100%
+gazette/spiders/se/se_itabaianinha.py                        8      0      0      0   100%
+gazette/spiders/se/se_japaratuba.py                          8      0      0      0   100%
+gazette/spiders/se/se_moita_bonita.py                        8      0      0      0   100%
+gazette/spiders/se/se_muribeca.py                            8      0      0      0   100%
+gazette/spiders/se/se_nossa_senhora_das_dores.py             8      0      0      0   100%
+gazette/spiders/se/se_nossa_senhora_de_lourdes.py            8      0      0      0   100%
+gazette/spiders/se/se_nossa_senhora_do_socorro.py            7      0      0      0   100%
+gazette/spiders/se/se_pedra_mole.py                          8      0      0      0   100%
+gazette/spiders/se/se_pirambu.py                             8      0      0      0   100%
+gazette/spiders/se/se_poco_verde.py                          8      0      0      0   100%
+gazette/spiders/se/se_riachao_do_dantas.py                   8      0      0      0   100%
+gazette/spiders/se/se_rosario_do_catete.py                   8      0      0      0   100%
+gazette/spiders/se/se_sao_domingos.py                        8      0      0      0   100%
+gazette/spiders/se/se_simao_dias.py                          8      0      0      0   100%
+gazette/spiders/se/se_siriri.py                              8      0      0      0   100%
+gazette/spiders/se/se_telha.py                               8      0      0      0   100%
+gazette/spiders/sp/__init__.py                               0      0      0      0   100%
+gazette/spiders/sp/sp_adolfo.py                              7      0      0      0   100%
+gazette/spiders/sp/sp_aguai.py                               7      0      0      0   100%
+gazette/spiders/sp/sp_aguas_da_prata.py                      7      0      0      0   100%
+gazette/spiders/sp/sp_aguas_de_sao_pedro.py                  7      0      0      0   100%
+gazette/spiders/sp/sp_alto_alegre.py                         7      0      0      0   100%
+gazette/spiders/sp/sp_alvares_florence.py                    7      0      0      0   100%
+gazette/spiders/sp/sp_andradina.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_aparecida.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_aracariguama.py                        7      0      0      0   100%
+gazette/spiders/sp/sp_aracatuba.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_arapei.py                              7      0      0      0   100%
+gazette/spiders/sp/sp_avanhandava.py                         7      0      0      0   100%
+gazette/spiders/sp/sp_avare.py                               7      0      0      0   100%
+gazette/spiders/sp/sp_barao_de_antonina.py                   7      0      0      0   100%
+gazette/spiders/sp/sp_barbosa.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_barueri.py                            54     39     18      0    21%   21-96
+gazette/spiders/sp/sp_birigui.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_botucatu.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_braganca_paulista.py                   7      0      0      0   100%
+gazette/spiders/sp/sp_brejo_alegre.py                        7      0      0      0   100%
+gazette/spiders/sp/sp_cacapava.py                           26     14      6      0    38%   17-20, 23-36
+gazette/spiders/sp/sp_campinas.py                           27     12      8      0    43%   21-22, 25-38
+gazette/spiders/sp/sp_campo_limpo_paulista.py                7      0      0      0   100%
+gazette/spiders/sp/sp_catanduva.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_charqueada.py                          7      0      0      0   100%
+gazette/spiders/sp/sp_coronel_macedo.py                      7      0      0      0   100%
+gazette/spiders/sp/sp_cunha.py                               7      0      0      0   100%
+gazette/spiders/sp/sp_dirce_reis.py                          7      0      0      0   100%
+gazette/spiders/sp/sp_dracena.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_eldorado.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_floreal.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_general_salgado.py                     7      0      0      0   100%
+gazette/spiders/sp/sp_glicerio.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_guaracai.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_guarulhos.py                          26     13      6      0    41%   19-20, 23-40
+gazette/spiders/sp/sp_ibitinga.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_iepe.py                                7      0      0      0   100%
+gazette/spiders/sp/sp_igaracu_do_tiete.py                    7      0      0      0   100%
+gazette/spiders/sp/sp_iracemapolis.py                        7      0      0      0   100%
+gazette/spiders/sp/sp_irapuru.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_itapeva.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_itapevi.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_itapirapua_paulista.py                 7      0      0      0   100%
+gazette/spiders/sp/sp_itapolis.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_itaporanga.py                          7      0      0      0   100%
+gazette/spiders/sp/sp_itapui.py                              7      0      0      0   100%
+gazette/spiders/sp/sp_itariri.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_itobi.py                               7      0      0      0   100%
+gazette/spiders/sp/sp_itu.py                                 7      0      0      0   100%
+gazette/spiders/sp/sp_jaboticabal.py                         7      0      0      0   100%
+gazette/spiders/sp/sp_jandira.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_jau_2023.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_joanopolis.py                          7      0      0      0   100%
+gazette/spiders/sp/sp_joao_ramalho.py                        7      0      0      0   100%
+gazette/spiders/sp/sp_jundiai.py                            38     24     14      0    27%   18-19, 24-46, 53-58
+gazette/spiders/sp/sp_junqueiropolis.py                      7      0      0      0   100%
+gazette/spiders/sp/sp_lagoinha.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_lavinia.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_luiziania.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_macatuba.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_macaubal.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_marilia.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_mira_estrela.py                        7      0      0      0   100%
+gazette/spiders/sp/sp_mirante_do_paranapanema.py             7      0      0      0   100%
+gazette/spiders/sp/sp_mogi_guacu.py                          7      0      0      0   100%
+gazette/spiders/sp/sp_monte_alto_2017.py                     7      0      0      0   100%
+gazette/spiders/sp/sp_monte_mor.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_monteiro_lobato.py                     7      0      0      0   100%
+gazette/spiders/sp/sp_nhandeara.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_nova_castilho.py                       7      0      0      0   100%
+gazette/spiders/sp/sp_nova_luzitania.py                      7      0      0      0   100%
+gazette/spiders/sp/sp_osasco.py                             27     13      8      0    40%   20-41
+gazette/spiders/sp/sp_ourinhos.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_palmital.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_parisi.py                              7      0      0      0   100%
+gazette/spiders/sp/sp_patrocinio_paulista.py                 7      0      0      0   100%
+gazette/spiders/sp/sp_paulinia.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_penapolis.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_piedade.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_pindorama.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_planalto.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_poloni.py                              7      0      0      0   100%
+gazette/spiders/sp/sp_pontes_gestal.py                       7      0      0      0   100%
+gazette/spiders/sp/sp_porangaba.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_potirendaba.py                         7      0      0      0   100%
+gazette/spiders/sp/sp_pratania.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_presidente_epitacio.py                 7      0      0      0   100%
+gazette/spiders/sp/sp_rio_claro.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_salto.py                               7      0      0      0   100%
+gazette/spiders/sp/sp_santa_ernestina.py                     7      0      0      0   100%
+gazette/spiders/sp/sp_santa_maria_da_serra.py                7      0      0      0   100%
+gazette/spiders/sp/sp_santo_andre.py                         7      0      0      0   100%
+gazette/spiders/sp/sp_santos.py                             18      6      4      0    55%   17-23
+gazette/spiders/sp/sp_sao_bernardo_do_campo.py               7      0      0      0   100%
+gazette/spiders/sp/sp_sao_jose_dos_campos.py                 7      0      0      0   100%
+gazette/spiders/sp/sp_sao_manuel.py                          7      0      0      0   100%
+gazette/spiders/sp/sp_sao_pedro.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_sao_roque.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_sao_sebastiao.py                      22      9      6      0    46%   22-23, 26-36
+gazette/spiders/sp/sp_sarutaia.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_sebastianopolis_do_sul.py              7      0      0      0   100%
+gazette/spiders/sp/sp_sertaozinho.py                         7      0      0      0   100%
+gazette/spiders/sp/sp_sumare.py                             20      9      4      0    46%   16-27
+gazette/spiders/sp/sp_tapirai.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_taquaral.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_taubate.py                             8      0      0      0   100%
+gazette/spiders/sp/sp_terra_roxa.py                          7      0      0      0   100%
+gazette/spiders/sp/sp_tremembe.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_turiuba.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_uniao_paulista.py                      7      0      0      0   100%
+gazette/spiders/sp/sp_valinhos.py                            7      0      0      0   100%
+gazette/spiders/sp/sp_valparaiso.py                          7      0      0      0   100%
+gazette/spiders/sp/sp_vera_cruz.py                           7      0      0      0   100%
+gazette/spiders/sp/sp_vinhedo.py                             7      0      0      0   100%
+gazette/spiders/sp/sp_votorantim.py                          7      0      0      0   100%
+gazette/spiders/sp/sp_votuporanga.py                         7      0      0      0   100%
+gazette/spiders/to/__init__.py                               0      0      0      0   100%
+gazette/spiders/to/to_aguiarnopolis.py                       7      0      0      0   100%
+gazette/spiders/to/to_aparecida_do_rio_negro.py              7      0      0      0   100%
+gazette/spiders/to/to_araguaina.py                           7      0      0      0   100%
+gazette/spiders/to/to_axixa_do_tocantins.py                  8      0      0      0   100%
+gazette/spiders/to/to_campos_lindos.py                       7      0      0      0   100%
+gazette/spiders/to/to_caseara.py                             7      0      0      0   100%
+gazette/spiders/to/to_centenario.py                          7      0      0      0   100%
+gazette/spiders/to/to_divinopolis_do_tocantins.py            7      0      0      0   100%
+gazette/spiders/to/to_goiatins.py                            7      0      0      0   100%
+gazette/spiders/to/to_gurupi.py                              8      0      0      0   100%
+gazette/spiders/to/to_lagoa_da_confusao.py                   7      0      0      0   100%
+gazette/spiders/to/to_lagoa_do_tocantins.py                  7      0      0      0   100%
+gazette/spiders/to/to_miracema_do_tocantins.py               7      0      0      0   100%
+gazette/spiders/to/to_muricilandia.py                        7      0      0      0   100%
+gazette/spiders/to/to_nazare.py                              7      0      0      0   100%
+gazette/spiders/to/to_palmas.py                             42     27      6      0    31%   21-32, 35-38, 41-70, 73-76
+gazette/spiders/to/to_peixe.py                               7      0      0      0   100%
+gazette/spiders/to/to_ponte_alta_do_tocantins.py             7      0      0      0   100%
+gazette/spiders/to/to_pugmil.py                              7      0      0      0   100%
+gazette/spiders/to/to_recursolandia.py                       7      0      0      0   100%
+gazette/spiders/to/to_sampaio.py                            30     16      4      0    41%   19-25, 30, 33-53
+gazette/spiders/to/to_santa_fe_do_araguaia.py                7      0      0      0   100%
+gazette/spiders/to/to_talisma.py                             7      0      0      0   100%
+gazette/spiders/to/to_tocantinia.py                          7      0      0      0   100%
+gazette/spiders/to/to_tocantinopolis.py                      7      0      0      0   100%
+gazette/spiders/to/to_tupirama.py                            7      0      0      0   100%
+gazette/utils/__init__.py                                    0      0      0      0   100%
+gazette/utils/api_client.py                                 59     37      8      1    34%   35-51, 54-58, 61-65, 68-72, 79-85, 95, 102-108, 118-120, 127, 137-147, 156-162
+gazette/utils/blocking.py                                    5      0      0      0   100%
+gazette/utils/database.py                                   40     33     14      0    13%   12-27, 42-66
+gazette/utils/dates.py                                      45      0     10      0   100%
+gazette/utils/extraction.py                                 59      0     24      0   100%
+----------------------------------------------------------------------------------------------------
+TOTAL                                                     6383   1877    886     20    63%
+Coverage JSON written to file ../../analise/out/coverage_after.json
+/home/gabrieldev/.cache/uv/archive-v0/owHYqGwjod-SxIbP/lib/python3.13/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7c6c1a7bcf40>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+================== 131 passed, 1 xfailed, 6 warnings in 5.80s ==================
