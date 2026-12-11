@@ -8,3 +8,7 @@ __pycache__/
 .coverage.*
 htmlcov/
 mutants/
+__pycache__/
+*.pyc
+*.db
+querido_diario_raspadores/data/
